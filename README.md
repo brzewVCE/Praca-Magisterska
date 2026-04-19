@@ -1,3 +1,4 @@
+
 W katalogu tym znajdują się wszystkie pliki szablonu w języku Latex prac dyplomowych dla studentów WIT PWr.
 Szablon jest dopasowany do kompilatora pdflatex.
 Data : 25.02.2026
