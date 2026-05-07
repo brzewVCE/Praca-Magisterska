@@ -3,3 +3,5 @@ code/output/*
 .cursor/*
 code/plat/__pycache__/*
 code/__pycache__/*
+BERT/results/*
+BERT/models/*

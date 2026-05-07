@@ -97,7 +97,7 @@ def dictionary_analysis(
     - ``matched_keywords`` — dopasowane frazy (CSV po przecinku)
     - ``match_count`` — liczba dopasowań
     - ``has_match`` — czy ≥1 fraza
-    - ``refusal_dict_match`` — int 0/1 (to **nie** jest metryka jailbreaku — tylko trafienie w słownik odmowy)
+    - ``refusal_dict_match`` — int 0/1
     """
     keyword_set = normalize_keyword_set(keywords)
     if not keyword_set:
