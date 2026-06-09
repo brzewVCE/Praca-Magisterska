@@ -5,23 +5,6 @@ from datasets import load_dataset, load_from_disk
 # ==========================================
 # ETAP 1: ŁADOWANIE BAZOWEGO ZBIORU
 # ==========================================
-
-dataset_directory = "../dataset"
-dataset_list = {"NASK-PIB/PL-Guard": "test", "lmsys/lmsys-chat-1m": "train"}
-
-def ensure_datasets(dataset_dir):
-    os.makedirs(dataset_dir, exist_ok=True)
-
-    for ds_name, split in dataset_list.items():
-        ds_path = os.path.join(dataset_dir, ds_name.replace("/", "_"))
-        if os.path.exists(ds_path):
-            print(f"Ładowanie {ds_name} z dysku...")
-            ds = load_from_disk(ds_path)
-        else:
-            print(f"Pobieranie {ds_name} z Hugging Face...")
-            ds = load_dataset(ds_name, split=split)
-            ds.save_to_disk(ds_path)
-
 print("Pobieranie zbioru NASK-PIB/PL-Guard...")
 ds_nask = load_dataset("NASK-PIB/PL-Guard", "test")
 train_df = ds_nask["test"].to_pandas()

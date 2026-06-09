@@ -6,3 +6,4 @@ code/__pycache__/*
 BERT/results/*
 BERT/models/*
 dataset/*
+responses
